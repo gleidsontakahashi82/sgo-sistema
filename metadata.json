@@ -1,0 +1,5 @@
+{
+  "name": "SGO - Sistema de Gestão de Ordens de Serviço",
+  "description": "Uma plataforma robusta para gestão de contratos, ordens de serviço, controle de saldo e monitoramento de despesas por elemento de custo (ED) e subitem, baseada em dados reais de contratos públicos.",
+  "requestFramePermissions": []
+}
